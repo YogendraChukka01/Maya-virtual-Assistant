@@ -1,42 +1,37 @@
 # Maya Live2D Studio
 
-Maya is a witch VTuber you can talk to in your browser. Type a message or use your mic and watch her react with expressions, props, and lip-sync. **Demo Witch** is ready to go with zero API keys.
+A witch VTuber who talks back. Give Maya a line and watch her eyes, expressions, and voice change with the conversation. Then frame the shot, summon a prop, or set up a green screen for OBS. It all runs in your browser.
 
-## Watch the walkthrough
+![Maya Live2D Studio showing Maya with heart-shaped eyes, a glowing magic staff, and a microphone](docs/maya-studio-preview.png)
 
-[![Play the Maya Studio Chrome walkthrough](docs/maya-studio-walkthrough.jpg)](docs/maya-studio-walkthrough.mp4)
+## Get started
 
-[Watch or download the 30-second Chrome walkthrough (MP4)](docs/maya-studio-walkthrough.mp4). The captions show what to click for demo chat, expressions, camera framing, OBS Clean Mode, Settings, and Quick action.
-
-## Get it running
-
-Install Node.js **20.19+ on Node 20 or 22.12+**, then run these commands from the project folder.
+Use **Node.js 20.19+ on the 20.x line or Node.js 22.12+** and a browser with WebGL. Chrome or Edge is a good starting point for voice controls.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [localhost:5173](http://localhost:5173/) or the URL Vite prints. Use a WebGL-capable browser. Chrome or Edge is the best starting point if you want browser speech recognition.
+Open [localhost:5173](http://localhost:5173/) or the address Vite prints. Choose **Show me some magic** in the chat to see Maya reply and react. **Demo Witch** works without an API key.
 
-## Your first session
+## Make the studio yours
 
-| Want to… | Do this |
+| Try this | Where to go |
 | --- | --- |
-| Chat with Maya | Click **Show me some magic** or type in **Message Maya** and press **Enter**. The reply shows which expression Maya picked. |
-| Talk hands-free | Hold **Talk** or **Space** to speak, then release to send. Click **VAD** for hands-free listening or **Mic sync** to test mouth movement from your mic. Chrome or Edge may ask for mic access. |
-| Change Maya’s look | Open **Expressions** to try star eyes, a little ghost, or the microphone pose. Open **Expression Inspector** to adjust the next activation’s blend or rename a label. |
-| Set up a stream shot | Pick a preset under **Camera**, then drag to pan or scroll to zoom. Choose **View → Chroma green** and hit **H** for a clean OBS capture. Hit **H** again to bring the controls back. |
-| Change AI, voice, or performance | Open **Studio → Studio Configuration**. Keep **Demo Witch** for a quick start or enter your own Gemini, OpenAI, or Anthropic key. Choose browser speech, OpenAI Audio, or ElevenLabs under **Voice & Lip-Sync**. Switch to **4096px Safe** if the stage struggles with 8K textures. |
-| Save your setup | Use **Studio → Export Studio Profile** and import the JSON when you want that setup back. API keys stay out of the profile and are stored in your current browser. |
+| **Chat or talk** | Type into **Message Maya** or hold **Talk** while you speak. Use **VAD** for hands-free listening, or **Mic sync** to see how Maya’s mouth responds to your microphone. |
+| **Give Maya a look** | Open **Expressions** for star eyes, the magic staff, a little ghost, and more. Use the **Expression Inspector** to change the blend intensity or rename a label for the AI. |
+| **Frame the scene** | Pick a **Camera** preset, then drag to pan or scroll to zoom. For OBS, choose **View → Chroma green** and click **Clean**. Click **Show HUD** to bring the controls back. |
+| **Pick a voice or AI** | In **Studio → Studio Configuration**, choose Gemini, OpenAI, or Anthropic with your own API key. **Voice & Lip-Sync** offers browser speech, OpenAI Audio, and ElevenLabs. Try **4096px Safe** in **8K & Physics** if 8K textures make the stage sluggish. |
+| **Save your setup** | Export a JSON profile from the **Studio** menu and import it later to bring back your preferences. Provider keys stay in your browser and are excluded from exports. |
 
-**Handy keys** · `Ctrl+K` search commands · `Ctrl+1` chat dock · `Ctrl+2` expression inspector · `Ctrl+M` hands-free · `M` mute · `Esc` skip speech or close a dialog · `0` reset expressions
+**Shortcuts** · `Ctrl+K` quick actions · `Ctrl+2` expression inspector · `M` mute · `Esc` skip speech · `H` toggle Clean Mode
 
-## What’s under the hood
+## How it works
 
-**React 19 + TypeScript** handle the UI. **Vite + Tailwind CSS** handle the build and styles. **PixiJS + Live2D Cubism 4** render Maya and her 12 expression layers. **Web Speech + Web Audio** handle transcription, browser voice, and lip-sync.
+React and TypeScript power the studio UI, with Vite and Tailwind CSS for the build and styles. PixiJS and Live2D Cubism 4 render Maya and her 12 expression layers. Web Speech and Web Audio handle browser voice features and lip-sync.
 
-A typed or spoken message goes to [the demo responder or selected AI provider](src/ai/aiClient.ts). Its reply carries an expression and an intensity. The [Live2D stage](src/live2d/Live2DStage.tsx) blends the expression while the [voice pipeline](src/voice/VoicePipeline.ts) speaks the reply. The demo’s text replies work without provider credentials. Browser voice and recognition depend on the device and available browser services.
+A typed message or voice transcript goes to the [demo responder or selected AI provider](src/ai/aiClient.ts). Maya’s reply includes an expression and its intensity so the [Live2D stage](src/live2d/Live2DStage.tsx) can react while the [voice pipeline](src/voice/VoicePipeline.ts) plays the response.
 
 ## Build and check
 
@@ -46,4 +41,4 @@ npm run preview
 npm run lint
 ```
 
-For a quick browser check, send a demo prompt, toggle a prop, pick a camera preset, enter and exit Clean Mode, and export and re-import a profile.
+For a quick check, send a demo prompt, toggle a prop, choose a camera preset, and try Clean Mode. Export and re-import a studio profile to confirm your preferences come back.
