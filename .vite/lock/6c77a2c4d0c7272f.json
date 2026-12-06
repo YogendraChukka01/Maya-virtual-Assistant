@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/chukk/Desktop/antigravity/yuna",
+  "configFile": null,
+  "mode": "development",
+  "pid": 12420,
+  "startTime": "win32:639321539640481327",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
