@@ -1,4 +1,4 @@
-# Maya Live2D Studio QA report
+# Maya Virtual Assistant QA report
 
 **Reviewed December 6, 2026.** The browser results below come from the local production preview tested in Chrome on Windows. The build and automated tests were rerun in the local working copy with Node.js 26.13.1. GitHub’s `main` contains the English guide, screenshot, and this report. The application changes and regression test file described below are still local.
 
