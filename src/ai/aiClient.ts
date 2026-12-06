@@ -103,7 +103,7 @@ function generateDemoResponse(
       intensity: 0.9,
     };
   }
-  if (/angry|mad|annoy|hate|baka|stupid|tease|prank|mean/.test(t) && has('sq')) {
+  if (/angry|mad|annoy|hate|stupid|tease|prank|mean/.test(t) && has('sq')) {
     return {
       reply: 'Hmph! Keep teasing the witch and I might just turn your keyboard into a frog!',
       expression: 'sq',

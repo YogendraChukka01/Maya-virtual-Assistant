@@ -344,7 +344,7 @@ export class VoicePipeline {
           voices.find(
             (v) =>
               v.lang.startsWith(settings.sttLang.slice(0, 2)) &&
-              /aria|jenny|zira|nanami|haruka|kyoko|xiaoxiao|natural|female/i.test(v.name)
+              /aria|jenny|zira|natural|female/i.test(v.name)
           ) ?? voices.find((v) => v.lang.startsWith(settings.sttLang.slice(0, 2)));
         if (preferred) utterance.voice = preferred;
       }

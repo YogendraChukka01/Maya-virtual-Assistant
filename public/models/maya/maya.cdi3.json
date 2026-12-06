@@ -4,12 +4,12 @@
 		{
 			"Id": "Param59",
 			"GroupId": "",
-			"Name": "星星"
+			"Name": "Star"
 		},
 		{
 			"Id": "Param60",
 			"GroupId": "",
-			"Name": "心"
+			"Name": "Heart"
 		},
 		{
 			"Id": "Param67",
@@ -64,67 +64,67 @@
 		{
 			"Id": "ParamAngleX",
 			"GroupId": "ParamGroup2",
-			"Name": "角度 X [AngleX]"
+			"Name": "Angle X [AngleX]"
 		},
 		{
 			"Id": "ParamAngleY",
 			"GroupId": "ParamGroup2",
-			"Name": "角度 Y [AngleY]"
+			"Name": "Angle Y [AngleY]"
 		},
 		{
 			"Id": "ParamAngleZ",
 			"GroupId": "ParamGroup2",
-			"Name": "角度 Z [AngleZ]"
+			"Name": "Angle Z [AngleZ]"
 		},
 		{
 			"Id": "ParamBodyAngleX",
 			"GroupId": "ParamGroup2",
-			"Name": "身体旋转　X [BodyAngleX]"
+			"Name": "Body Angle X [BodyAngleX]"
 		},
 		{
 			"Id": "ParamBodyAngleY",
 			"GroupId": "ParamGroup2",
-			"Name": "身体旋转　Y [BodyAngleY]"
+			"Name": "Body Angle Y [BodyAngleY]"
 		},
 		{
 			"Id": "ParamBodyAngleZ",
 			"GroupId": "ParamGroup2",
-			"Name": "(头发Z) 身体旋转　Z [BodyAngleZ]"
+			"Name": "(Hair Z) Body Angle Z [BodyAngleZ]"
 		},
 		{
 			"Id": "Param22",
 			"GroupId": "ParamGroup2",
-			"Name": "头Z身[physics]"
+			"Name": "Head Body Z [physics]"
 		},
 		{
 			"Id": "Param7",
 			"GroupId": "ParamGroup2",
-			"Name": "身子x惯性[physics]"
+			"Name": "Body X Inertia [physics]"
 		},
 		{
 			"Id": "Param8",
 			"GroupId": "ParamGroup2",
-			"Name": "身子y惯性[physics]"
+			"Name": "Body Y Inertia [physics]"
 		},
 		{
 			"Id": "Param42",
 			"GroupId": "ParamGroup2",
-			"Name": "头z惯性[physics]"
+			"Name": "Head Z Inertia [physics]"
 		},
 		{
 			"Id": "ParamBreath",
 			"GroupId": "ParamGroup2",
-			"Name": "呼吸[Breath]"
+			"Name": "Breath [Breath]"
 		},
 		{
 			"Id": "ParamEyeLOpen",
 			"GroupId": "ParamGroup",
-			"Name": "左眼　开闭[EyeLOpen]"
+			"Name": "Left Eye Open [EyeLOpen]"
 		},
 		{
 			"Id": "ParamEyeLSmile",
 			"GroupId": "ParamGroup",
-			"Name": "左眼　微笑[EyeLSmile]"
+			"Name": "Left Eye Smile [EyeLSmile]"
 		},
 		{
 			"Id": "Param58",
@@ -134,12 +134,12 @@
 		{
 			"Id": "ParamEyeROpen",
 			"GroupId": "ParamGroup",
-			"Name": "右眼　开闭[EyeROpen]"
+			"Name": "Right Eye Open [EyeROpen]"
 		},
 		{
 			"Id": "ParamEyeRSmile",
 			"GroupId": "ParamGroup",
-			"Name": "右眼  微笑[EyeRSmile]"
+			"Name": "Right Eye Smile [EyeRSmile]"
 		},
 		{
 			"Id": "Param57",
@@ -149,42 +149,42 @@
 		{
 			"Id": "Param23",
 			"GroupId": "ParamGroup",
-			"Name": "眼珠物理[physics]"
+			"Name": "Eyeball Physics [physics]"
 		},
 		{
 			"Id": "Param24",
 			"GroupId": "ParamGroup",
-			"Name": "眼珠物理y[physics]"
+			"Name": "Eyeball Physics Y [physics]"
 		},
 		{
 			"Id": "ParamEyeBallX",
 			"GroupId": "ParamGroup",
-			"Name": "眼球 X[EyeBallX]"
+			"Name": "Eyeball X [EyeBallX]"
 		},
 		{
 			"Id": "ParamEyeBallY",
 			"GroupId": "ParamGroup",
-			"Name": "眼球 Y[EyeBallY]"
+			"Name": "Eyeball Y [EyeBallY]"
 		},
 		{
 			"Id": "Param11",
 			"GroupId": "ParamGroup",
-			"Name": "眼框物理x[physics]"
+			"Name": "Eye Socket Physics X [physics]"
 		},
 		{
 			"Id": "Param16",
 			"GroupId": "ParamGroup",
-			"Name": "眼框物理y[physics]"
+			"Name": "Eye Socket Physics Y [physics]"
 		},
 		{
 			"Id": "ParamBrowLY",
 			"GroupId": "ParamGroup",
-			"Name": "眉  上下[BrowLY]"
+			"Name": "Brow Y [BrowLY]"
 		},
 		{
 			"Id": "ParamBrowLForm",
 			"GroupId": "ParamGroup",
-			"Name": "眉　変形[BrowLForm]"
+			"Name": "Brow Form [BrowLForm]"
 		},
 		{
 			"Id": "Param43",
@@ -199,12 +199,12 @@
 		{
 			"Id": "ParamMouthForm",
 			"GroupId": "ParamGroup3",
-			"Name": "嘴部　变形[MouthForm]"
+			"Name": "Mouth Form [MouthForm]"
 		},
 		{
 			"Id": "ParamMouthOpenY",
 			"GroupId": "ParamGroup3",
-			"Name": "嘴巴　张开和闭合[MouthOpenY]"
+			"Name": "Mouth Open/Close [MouthOpenY]"
 		},
 		{
 			"Id": "Param333",
@@ -219,102 +219,102 @@
 		{
 			"Id": "Param55",
 			"GroupId": "ParamGroup3",
-			"Name": "歪嘴物理[physics]"
+			"Name": "Mouth Tilt Physics [physics]"
 		},
 		{
 			"Id": "Param46",
 			"GroupId": "ParamGroup48",
-			"Name": "舌头TongueOut"
+			"Name": "TongueOut"
 		},
 		{
 			"Id": "Param20",
 			"GroupId": "ParamGroup48",
-			"Name": "歪嘴MouthX"
+			"Name": "MouthX"
 		},
 		{
 			"Id": "Param53",
 			"GroupId": "ParamGroup48",
-			"Name": "生气Angry"
+			"Name": "Angry"
 		},
 		{
 			"Id": "Param21",
 			"GroupId": "ParamGroup48",
-			"Name": "鼓脸CheeckPuff"
+			"Name": "CheekPuff"
 		},
 		{
 			"Id": "Param48",
 			"GroupId": "ParamGroup48",
-			"Name": "撅嘴Mouthshrug"
+			"Name": "MouthShrug"
 		},
 		{
 			"Id": "Param45",
 			"GroupId": "ParamGroup48",
-			"Name": "嘟嘴Mouthfunnel"
+			"Name": "MouthFunnel"
 		},
 		{
 			"Id": "Param47",
 			"GroupId": "ParamGroup48",
-			"Name": "用力挤嘴MouthPressLipOpen"
+			"Name": "MouthPressLipOpen"
 		},
 		{
 			"Id": "Param49",
 			"GroupId": "ParamGroup48",
-			"Name": "嘴巴宽MouthPuckerWiden"
+			"Name": "MouthPuckerWiden"
 		},
 		{
 			"Id": "Param50",
 			"GroupId": "ParamGroup48",
-			"Name": "下巴JawOpen"
+			"Name": "JawOpen"
 		},
 		{
 			"Id": "Param51",
 			"GroupId": "ParamGroup48",
-			"Name": "挤眼睛EyeSquint"
+			"Name": "EyeSquint"
 		},
 		{
 			"Id": "Param52",
 			"GroupId": "ParamGroup48",
-			"Name": "2挤眼睛EyeSquint"
+			"Name": "2 EyeSquint"
 		},
 		{
 			"Id": "Param",
 			"GroupId": "ParamGroup5",
-			"Name": "头x1"
+			"Name": "Head X1"
 		},
 		{
 			"Id": "Param2",
 			"GroupId": "ParamGroup5",
-			"Name": "头y1"
+			"Name": "Head Y1"
 		},
 		{
 			"Id": "Param9",
 			"GroupId": "ParamGroup5",
-			"Name": "头x2"
+			"Name": "Head X2"
 		},
 		{
 			"Id": "Param3",
 			"GroupId": "ParamGroup5",
-			"Name": "头y2"
+			"Name": "Head Y2"
 		},
 		{
 			"Id": "Param4",
 			"GroupId": "ParamGroup5",
-			"Name": "身x1"
+			"Name": "Body X1"
 		},
 		{
 			"Id": "Param10",
 			"GroupId": "ParamGroup5",
-			"Name": "身y1"
+			"Name": "Body Y1"
 		},
 		{
 			"Id": "Param5",
 			"GroupId": "ParamGroup5",
-			"Name": "身x2"
+			"Name": "Body X2"
 		},
 		{
 			"Id": "Param6",
 			"GroupId": "ParamGroup5",
-			"Name": "身y2"
+			"Name": "Body Y2"
 		},
 		{
 			"Id": "Param19",
@@ -329,12 +329,12 @@
 		{
 			"Id": "Param12",
 			"GroupId": "ParamGroup5",
-			"Name": "胸x"
+			"Name": "Chest X"
 		},
 		{
 			"Id": "Param17",
 			"GroupId": "ParamGroup5",
-			"Name": "胸y"
+			"Name": "Chest Y"
 		},
 		{
 			"Id": "Param63",
@@ -344,112 +344,112 @@
 		{
 			"Id": "Param13",
 			"GroupId": "ParamGroup5",
-			"Name": "耳朵←1"
+			"Name": "Ear Left 1"
 		},
 		{
 			"Id": "Param14",
 			"GroupId": "ParamGroup5",
-			"Name": "耳朵←2"
+			"Name": "Ear Left 2"
 		},
 		{
 			"Id": "Param15",
 			"GroupId": "ParamGroup5",
-			"Name": "耳朵→1"
+			"Name": "Ear Right 1"
 		},
 		{
 			"Id": "Param18",
 			"GroupId": "ParamGroup5",
-			"Name": "耳朵→2"
+			"Name": "Ear Right 2"
 		},
 		{
 			"Id": "Param25",
 			"GroupId": "ParamGroup13",
-			"Name": "哭哭"
+			"Name": "Crying"
 		},
 		{
 			"Id": "Param26",
 			"GroupId": "ParamGroup13",
-			"Name": "哭哭2"
+			"Name": "Crying 2"
 		},
 		{
 			"Id": "Param27",
 			"GroupId": "ParamGroup13",
-			"Name": "哭哭3"
+			"Name": "Crying 3"
 		},
 		{
 			"Id": "Param70",
 			"GroupId": "ParamGroup13",
-			"Name": "参数258"
+			"Name": "Param 258"
 		},
 		{
 			"Id": "Param28",
 			"GroupId": "ParamGroup13",
-			"Name": "招手1"
+			"Name": "Wave 1"
 		},
 		{
 			"Id": "Param30",
 			"GroupId": "ParamGroup13",
-			"Name": "招手2"
+			"Name": "Wave 2"
 		},
 		{
 			"Id": "Param29",
 			"GroupId": "ParamGroup13",
-			"Name": "衣服22"
+			"Name": "Outfit 22"
 		},
 		{
 			"Id": "Param31",
 			"GroupId": "ParamGroup13",
-			"Name": "衣服3"
+			"Name": "Outfit 3"
 		},
 		{
 			"Id": "Param32",
 			"GroupId": "ParamGroup13",
-			"Name": "衣服33"
+			"Name": "Outfit 33"
 		},
 		{
 			"Id": "Param33",
 			"GroupId": "ParamGroup13",
-			"Name": "衣服333"
+			"Name": "Outfit 333"
 		},
 		{
 			"Id": "Param34",
 			"GroupId": "ParamGroup13",
-			"Name": "飘1"
+			"Name": "Flutter 1"
 		},
 		{
 			"Id": "Param35",
 			"GroupId": "ParamGroup13",
-			"Name": "飘2"
+			"Name": "Flutter 2"
 		},
 		{
 			"Id": "Param36",
 			"GroupId": "ParamGroup13",
-			"Name": "飘3"
+			"Name": "Flutter 3"
 		},
 		{
 			"Id": "Param37",
 			"GroupId": "ParamGroup13",
-			"Name": "耳坠"
+			"Name": "Eardrop"
 		},
 		{
 			"Id": "Param38",
 			"GroupId": "ParamGroup13",
-			"Name": "左耳1"
+			"Name": "Left Ear 1"
 		},
 		{
 			"Id": "Param39",
 			"GroupId": "ParamGroup13",
-			"Name": "左耳2"
+			"Name": "Left Ear 2"
 		},
 		{
 			"Id": "Param40",
 			"GroupId": "ParamGroup13",
-			"Name": "右耳1"
+			"Name": "Right Ear 1"
 		},
 		{
 			"Id": "Param41",
 			"GroupId": "ParamGroup13",
-			"Name": "右耳2"
+			"Name": "Right Ear 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh610",
@@ -799,242 +799,242 @@
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh211",
 			"GroupId": "ParamGroup21",
-			"Name": "[0]耳环"
+			"Name": "[0]Earring"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh211",
 			"GroupId": "ParamGroup21",
-			"Name": "[1]耳环"
+			"Name": "[1]Earring"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh211",
 			"GroupId": "ParamGroup21",
-			"Name": "[2]耳环"
+			"Name": "[2]Earring"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh473",
 			"GroupId": "ParamGroup22",
-			"Name": "[0]耳环"
+			"Name": "[0]Earring"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh473",
 			"GroupId": "ParamGroup22",
-			"Name": "[1]耳环"
+			"Name": "[1]Earring"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh473",
 			"GroupId": "ParamGroup22",
-			"Name": "[2]耳环"
+			"Name": "[2]Earring"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh224",
 			"GroupId": "ParamGroup23",
-			"Name": "[0]挂坠1"
+			"Name": "[0]Pendant 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh224",
 			"GroupId": "ParamGroup23",
-			"Name": "[1]挂坠1"
+			"Name": "[1]Pendant 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh224",
 			"GroupId": "ParamGroup23",
-			"Name": "[2]挂坠1"
+			"Name": "[2]Pendant 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh225",
 			"GroupId": "ParamGroup24",
-			"Name": "[0]挂坠2"
+			"Name": "[0]Pendant 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh225",
 			"GroupId": "ParamGroup24",
-			"Name": "[1]挂坠2"
+			"Name": "[1]Pendant 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh225",
 			"GroupId": "ParamGroup24",
-			"Name": "[2]挂坠2"
+			"Name": "[2]Pendant 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh201",
 			"GroupId": "ParamGroup25",
-			"Name": "[0]帽子2"
+			"Name": "[0]Hat 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh201",
 			"GroupId": "ParamGroup25",
-			"Name": "[1]帽子2"
+			"Name": "[1]Hat 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh201",
 			"GroupId": "ParamGroup25",
-			"Name": "[2]帽子2"
+			"Name": "[2]Hat 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh201",
 			"GroupId": "ParamGroup25",
-			"Name": "[3]帽子2"
+			"Name": "[3]Hat 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh201",
 			"GroupId": "ParamGroup25",
-			"Name": "[4]帽子2"
+			"Name": "[4]Hat 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh202",
 			"GroupId": "ParamGroup26",
-			"Name": "[0]帽子3"
+			"Name": "[0]Hat 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh202",
 			"GroupId": "ParamGroup26",
-			"Name": "[1]帽子3"
+			"Name": "[1]Hat 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh202",
 			"GroupId": "ParamGroup26",
-			"Name": "[2]帽子3"
+			"Name": "[2]Hat 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh203",
 			"GroupId": "ParamGroup27",
-			"Name": "[0]帽子4"
+			"Name": "[0]Hat 4"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh203",
 			"GroupId": "ParamGroup27",
-			"Name": "[1]帽子4"
+			"Name": "[1]Hat 4"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh203",
 			"GroupId": "ParamGroup27",
-			"Name": "[2]帽子4"
+			"Name": "[2]Hat 4"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh185",
 			"GroupId": "ParamGroup28",
-			"Name": "[0]羽毛2"
+			"Name": "[0]Feather 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh185",
 			"GroupId": "ParamGroup28",
-			"Name": "[1]羽毛2"
+			"Name": "[1]Feather 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh185",
 			"GroupId": "ParamGroup28",
-			"Name": "[2]羽毛2"
+			"Name": "[2]Feather 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh185",
 			"GroupId": "ParamGroup28",
-			"Name": "[3]羽毛2"
+			"Name": "[3]Feather 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh185",
 			"GroupId": "ParamGroup28",
-			"Name": "[4]羽毛2"
+			"Name": "[4]Feather 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh183",
 			"GroupId": "ParamGroup29",
-			"Name": "[0]羽毛1"
+			"Name": "[0]Feather 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh183",
 			"GroupId": "ParamGroup29",
-			"Name": "[1]羽毛1"
+			"Name": "[1]Feather 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh183",
 			"GroupId": "ParamGroup29",
-			"Name": "[2]羽毛1"
+			"Name": "[2]Feather 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh183",
 			"GroupId": "ParamGroup29",
-			"Name": "[3]羽毛1"
+			"Name": "[3]Feather 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh183",
 			"GroupId": "ParamGroup29",
-			"Name": "[4]羽毛1"
+			"Name": "[4]Feather 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh195",
 			"GroupId": "ParamGroup30",
-			"Name": "[0]坠饰3"
+			"Name": "[0]Charm 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh195",
 			"GroupId": "ParamGroup30",
-			"Name": "[1]坠饰3"
+			"Name": "[1]Charm 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh195",
 			"GroupId": "ParamGroup30",
-			"Name": "[2]坠饰3"
+			"Name": "[2]Charm 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh195",
 			"GroupId": "ParamGroup30",
-			"Name": "[3]坠饰3"
+			"Name": "[3]Charm 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh195",
 			"GroupId": "ParamGroup30",
-			"Name": "[4]坠饰3"
+			"Name": "[4]Charm 3"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh194",
 			"GroupId": "ParamGroup31",
-			"Name": "[0]坠饰2"
+			"Name": "[0]Charm 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh194",
 			"GroupId": "ParamGroup31",
-			"Name": "[1]坠饰2"
+			"Name": "[1]Charm 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh194",
 			"GroupId": "ParamGroup31",
-			"Name": "[2]坠饰2"
+			"Name": "[2]Charm 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh194",
 			"GroupId": "ParamGroup31",
-			"Name": "[3]坠饰2"
+			"Name": "[3]Charm 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh194",
 			"GroupId": "ParamGroup31",
-			"Name": "[4]坠饰2"
+			"Name": "[4]Charm 2"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh193",
 			"GroupId": "ParamGroup32",
-			"Name": "[0]坠饰1"
+			"Name": "[0]Charm 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh193",
 			"GroupId": "ParamGroup32",
-			"Name": "[1]坠饰1"
+			"Name": "[1]Charm 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh193",
 			"GroupId": "ParamGroup32",
-			"Name": "[2]坠饰1"
+			"Name": "[2]Charm 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh193",
 			"GroupId": "ParamGroup32",
-			"Name": "[3]坠饰1"
+			"Name": "[3]Charm 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh193",
 			"GroupId": "ParamGroup32",
-			"Name": "[4]坠饰1"
+			"Name": "[4]Charm 1"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh131",
@@ -1069,77 +1069,77 @@
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh29",
 			"GroupId": "ParamGroup36",
-			"Name": "[0]小幽灵"
+			"Name": "[0]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh29",
 			"GroupId": "ParamGroup36",
-			"Name": "[1]小幽灵"
+			"Name": "[1]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh29",
 			"GroupId": "ParamGroup36",
-			"Name": "[2]小幽灵"
+			"Name": "[2]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh29",
 			"GroupId": "ParamGroup36",
-			"Name": "[3]小幽灵"
+			"Name": "[3]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh29",
 			"GroupId": "ParamGroup36",
-			"Name": "[4]小幽灵"
+			"Name": "[4]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh25",
 			"GroupId": "ParamGroup37",
-			"Name": "[0]小幽灵"
+			"Name": "[0]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh25",
 			"GroupId": "ParamGroup37",
-			"Name": "[1]小幽灵"
+			"Name": "[1]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh25",
 			"GroupId": "ParamGroup37",
-			"Name": "[2]小幽灵"
+			"Name": "[2]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh25",
 			"GroupId": "ParamGroup37",
-			"Name": "[3]小幽灵"
+			"Name": "[3]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh25",
 			"GroupId": "ParamGroup37",
-			"Name": "[4]小幽灵"
+			"Name": "[4]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh21",
 			"GroupId": "ParamGroup38",
-			"Name": "[0]小幽灵"
+			"Name": "[0]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh21",
 			"GroupId": "ParamGroup38",
-			"Name": "[1]小幽灵"
+			"Name": "[1]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh21",
 			"GroupId": "ParamGroup38",
-			"Name": "[2]小幽灵"
+			"Name": "[2]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh21",
 			"GroupId": "ParamGroup38",
-			"Name": "[3]小幽灵"
+			"Name": "[3]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh21",
 			"GroupId": "ParamGroup38",
-			"Name": "[4]小幽灵"
+			"Name": "[4]Little Ghost"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh218",
@@ -1174,27 +1174,27 @@
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh222",
 			"GroupId": "ParamGroup41",
-			"Name": "[0]辫子阴影"
+			"Name": "[0]Braid Shadow"
 		},
 		{
 			"Id": "Param_Angle_Rotation_2_ArtMesh222",
 			"GroupId": "ParamGroup41",
-			"Name": "[1]辫子阴影"
+			"Name": "[1]Braid Shadow"
 		},
 		{
 			"Id": "Param_Angle_Rotation_3_ArtMesh222",
 			"GroupId": "ParamGroup41",
-			"Name": "[2]辫子阴影"
+			"Name": "[2]Braid Shadow"
 		},
 		{
 			"Id": "Param_Angle_Rotation_4_ArtMesh222",
 			"GroupId": "ParamGroup41",
-			"Name": "[3]辫子阴影"
+			"Name": "[3]Braid Shadow"
 		},
 		{
 			"Id": "Param_Angle_Rotation_5_ArtMesh222",
 			"GroupId": "ParamGroup41",
-			"Name": "[4]辫子阴影"
+			"Name": "[4]Braid Shadow"
 		},
 		{
 			"Id": "Param_Angle_Rotation_1_ArtMesh221",
@@ -1401,17 +1401,17 @@
 		{
 			"Id": "ParamGroup2",
 			"GroupId": "",
-			"Name": "头角度"
+			"Name": "Head Angle"
 		},
 		{
 			"Id": "ParamGroup",
 			"GroupId": "",
-			"Name": "眼睛"
+			"Name": "Eyes"
 		},
 		{
 			"Id": "ParamGroup3",
 			"GroupId": "",
-			"Name": "嘴"
+			"Name": "Mouth"
 		},
 		{
 			"Id": "ParamGroup48",
@@ -1421,12 +1421,12 @@
 		{
 			"Id": "ParamGroup5",
 			"GroupId": "",
-			"Name": "头发摆动"
+			"Name": "Hair Sway"
 		},
 		{
 			"Id": "ParamGroup13",
 			"GroupId": "",
-			"Name": "部件摆动"
+			"Name": "Part Sway"
 		},
 		{
 			"Id": "ParamGroup4",
@@ -1506,67 +1506,67 @@
 		{
 			"Id": "ParamGroup21",
 			"GroupId": "",
-			"Name": "耳环"
+			"Name": "Earring"
 		},
 		{
 			"Id": "ParamGroup22",
 			"GroupId": "",
-			"Name": "耳环"
+			"Name": "Earring"
 		},
 		{
 			"Id": "ParamGroup23",
 			"GroupId": "",
-			"Name": "挂坠1"
+			"Name": "Pendant 1"
 		},
 		{
 			"Id": "ParamGroup24",
 			"GroupId": "",
-			"Name": "挂坠2"
+			"Name": "Pendant 2"
 		},
 		{
 			"Id": "ParamGroup25",
 			"GroupId": "",
-			"Name": "帽子2"
+			"Name": "Hat 2"
 		},
 		{
 			"Id": "ParamGroup26",
 			"GroupId": "",
-			"Name": "帽子3"
+			"Name": "Hat 3"
 		},
 		{
 			"Id": "ParamGroup27",
 			"GroupId": "",
-			"Name": "帽子4"
+			"Name": "Hat 4"
 		},
 		{
 			"Id": "ParamGroup28",
 			"GroupId": "",
-			"Name": "羽毛2"
+			"Name": "Feather 2"
 		},
 		{
 			"Id": "ParamGroup29",
 			"GroupId": "",
-			"Name": "羽毛1"
+			"Name": "Feather 1"
 		},
 		{
 			"Id": "ParamGroup30",
 			"GroupId": "",
-			"Name": "坠饰3"
+			"Name": "Charm 3"
 		},
 		{
 			"Id": "ParamGroup31",
 			"GroupId": "",
-			"Name": "坠饰2"
+			"Name": "Charm 2"
 		},
 		{
 			"Id": "ParamGroup32",
 			"GroupId": "",
-			"Name": "坠饰1"
+			"Name": "Charm 1"
 		},
 		{
 			"Id": "ParamGroup33",
 			"GroupId": "",
-			"Name": "坠饰3"
+			"Name": "Charm 3"
 		},
 		{
 			"Id": "ParamGroup34",
@@ -1581,17 +1581,17 @@
 		{
 			"Id": "ParamGroup36",
 			"GroupId": "",
-			"Name": "小幽灵"
+			"Name": "Little Ghost"
 		},
 		{
 			"Id": "ParamGroup37",
 			"GroupId": "",
-			"Name": "小幽灵"
+			"Name": "Little Ghost"
 		},
 		{
 			"Id": "ParamGroup38",
 			"GroupId": "",
-			"Name": "小幽灵"
+			"Name": "Little Ghost"
 		},
 		{
 			"Id": "ParamGroup39",
@@ -1606,7 +1606,7 @@
 		{
 			"Id": "ParamGroup41",
 			"GroupId": "",
-			"Name": "辫子阴影"
+			"Name": "Braid Shadow"
 		},
 		{
 			"Id": "ParamGroup42",
@@ -1672,59 +1672,59 @@
 	"Parts": [
 		{
 			"Id": "Part84",
-			"Name": "法杖"
+			"Name": "Magic Wand"
 		},
 		{
 			"Id": "Part",
-			"Name": "组 1"
+			"Name": "Group 1"
 		},
 		{
 			"Id": "ArtMesh183_Skinning",
-			"Name": "羽毛1(蒙皮)"
+			"Name": "Feather 1 (Skinning)"
 		},
 		{
 			"Id": "Part75",
-			"Name": "羽毛1(旋转)"
+			"Name": "Feather 1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh185_Skinning",
-			"Name": "羽毛2(蒙皮)"
+			"Name": "Feather 2 (Skinning)"
 		},
 		{
 			"Id": "Part74",
-			"Name": "羽毛2(旋转)"
+			"Name": "Feather 2 (Rotation)"
 		},
 		{
 			"Id": "Part85",
-			"Name": "幽灵火"
+			"Name": "Ghost Fire"
 		},
 		{
 			"Id": "Part86",
-			"Name": "装饰"
+			"Name": "Ornaments"
 		},
 		{
 			"Id": "Part87",
-			"Name": "武器"
+			"Name": "Weapon"
 		},
 		{
 			"Id": "Part2",
-			"Name": "小幽灵"
+			"Name": "Little Ghost"
 		},
 		{
 			"Id": "Part16",
-			"Name": "动作"
+			"Name": "Motion"
 		},
 		{
 			"Id": "Part41",
-			"Name": "人物"
+			"Name": "Character"
 		},
 		{
 			"Id": "Part88",
-			"Name": "吊坠"
+			"Name": "Pendant"
 		},
 		{
 			"Id": "Part3",
-			"Name": "特效"
+			"Name": "Effects"
 		},
 		{
 			"Id": "Part4",
@@ -1740,359 +1740,359 @@
 		},
 		{
 			"Id": "Part17",
-			"Name": "手柄手臂"
+			"Name": "Controller Arm"
 		},
 		{
 			"Id": "Part25",
-			"Name": "右小臂（手背、麦克风、手掌"
+			"Name": "Right Forearm (Hand, Mic, Palm)"
 		},
 		{
 			"Id": "Part34",
-			"Name": "手合十托脸"
+			"Name": "Hands Cupping Face"
 		},
 		{
 			"Id": "Part42",
-			"Name": "黑帽子"
+			"Name": "Black Hat"
 		},
 		{
 			"Id": "Part50",
-			"Name": "上衣蝴蝶结"
+			"Name": "Top Bow"
 		},
 		{
 			"Id": "Part52",
-			"Name": "头"
+			"Name": "Head"
 		},
 		{
 			"Id": "Part47",
-			"Name": "耳环"
+			"Name": "Earring"
 		},
 		{
 			"Id": "Part51",
-			"Name": "辫子"
+			"Name": "Braid"
 		},
 		{
 			"Id": "Part95",
-			"Name": "身体"
+			"Name": "Body"
 		},
 		{
 			"Id": "Part139",
-			"Name": "后发"
+			"Name": "Back Hair"
 		},
 		{
 			"Id": "Part149",
-			"Name": "帽子后"
+			"Name": "Hat Back"
 		},
 		{
 			"Id": "Part171",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part172",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "ArtMesh21_Skinning",
-			"Name": "小幽灵(蒙皮)"
+			"Name": "Little Ghost (Skinning)"
 		},
 		{
 			"Id": "Part9",
-			"Name": "小幽灵(旋转)"
+			"Name": "Little Ghost (Rotation)"
 		},
 		{
 			"Id": "ArtMesh25_Skinning",
-			"Name": "小幽灵(蒙皮)"
+			"Name": "Little Ghost (Skinning)"
 		},
 		{
 			"Id": "Part8",
-			"Name": "小幽灵(旋转)"
+			"Name": "Little Ghost (Rotation)"
 		},
 		{
 			"Id": "ArtMesh29_Skinning",
-			"Name": "小幽灵(蒙皮)"
+			"Name": "Little Ghost (Skinning)"
 		},
 		{
 			"Id": "Part7",
-			"Name": "小幽灵(旋转)"
+			"Name": "Little Ghost (Rotation)"
 		},
 		{
 			"Id": "Part18",
-			"Name": "小臂（横前"
+			"Name": "Forearm (Front)"
 		},
 		{
 			"Id": "Part21",
-			"Name": "手柄手"
+			"Name": "Controller Hand"
 		},
 		{
 			"Id": "Part24",
-			"Name": "小臂（横后"
+			"Name": "Forearm (Back)"
 		},
 		{
 			"Id": "Part26",
-			"Name": "前片"
+			"Name": "Front Piece"
 		},
 		{
 			"Id": "Part27",
-			"Name": "手背"
+			"Name": "Back of Hand"
 		},
 		{
 			"Id": "Part28",
-			"Name": "拿麦克风"
+			"Name": "Holding Microphone"
 		},
 		{
 			"Id": "Part33",
-			"Name": "手掌"
+			"Name": "Palm"
 		},
 		{
 			"Id": "Part35",
-			"Name": "左小臂（竖"
+			"Name": "Left Forearm (Vertical)"
 		},
 		{
 			"Id": "Part38",
-			"Name": "右小臂（竖"
+			"Name": "Right Forearm (Vertical)"
 		},
 		{
 			"Id": "Part43",
-			"Name": "帽子装饰"
+			"Name": "Hat Ornament"
 		},
 		{
 			"Id": "Part45",
-			"Name": "帽子"
+			"Name": "Hat"
 		},
 		{
 			"Id": "ArtMesh216_Skinning",
-			"Name": "3(蒙皮)"
+			"Name": "3 (Skinning)"
 		},
 		{
 			"Id": "Part11",
-			"Name": "3(旋转)"
+			"Name": "3 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh218_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part10",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "Part53",
-			"Name": "眼镜"
+			"Name": "Glasses"
 		},
 		{
 			"Id": "Part54",
-			"Name": "刘海"
+			"Name": "Bangs"
 		},
 		{
 			"Id": "Part62",
-			"Name": "表情"
+			"Name": "Expressions"
 		},
 		{
 			"Id": "Part89",
-			"Name": "默认五官"
+			"Name": "Default Features"
 		},
 		{
 			"Id": "Part94",
-			"Name": "脸"
+			"Name": "Face"
 		},
 		{
 			"Id": "Part48",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part49",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "ArtMesh220_Skinning",
-			"Name": "1(蒙皮)"
+			"Name": "1 (Skinning)"
 		},
 		{
 			"Id": "Part14",
-			"Name": "1(旋转)"
+			"Name": "1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh221_Skinning",
-			"Name": "2(蒙皮)"
+			"Name": "2 (Skinning)"
 		},
 		{
 			"Id": "Part13",
-			"Name": "2(旋转)"
+			"Name": "2 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh222_Skinning",
-			"Name": "辫子阴影(蒙皮)"
+			"Name": "Braid Shadow (Skinning)"
 		},
 		{
 			"Id": "Part12",
-			"Name": "辫子阴影(旋转)"
+			"Name": "Braid Shadow (Rotation)"
 		},
 		{
 			"Id": "Part96",
-			"Name": "腰带装饰"
+			"Name": "Belt Ornament"
 		},
 		{
 			"Id": "Part97",
-			"Name": "上半身"
+			"Name": "Upper Body"
 		},
 		{
 			"Id": "Part117",
-			"Name": "下半身"
+			"Name": "Lower Body"
 		},
 		{
 			"Id": "Part138",
-			"Name": "裙撑后"
+			"Name": "Petticoat Back"
 		},
 		{
 			"Id": "Part140",
-			"Name": "短发"
+			"Name": "Short Hair"
 		},
 		{
 			"Id": "Part145",
-			"Name": "长发"
+			"Name": "Long Hair"
 		},
 		{
 			"Id": "ArtMesh88_Skinning",
-			"Name": "1(蒙皮)"
+			"Name": "1 (Skinning)"
 		},
 		{
 			"Id": "Part176",
-			"Name": "1(旋转)"
+			"Name": "1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh52_Skinning",
-			"Name": "4(蒙皮)"
+			"Name": "4 (Skinning)"
 		},
 		{
 			"Id": "Part177",
-			"Name": "4(旋转)"
+			"Name": "4 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh58_Skinning",
-			"Name": "10(蒙皮)"
+			"Name": "10 (Skinning)"
 		},
 		{
 			"Id": "Part178",
-			"Name": "10(旋转)"
+			"Name": "10 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh59_Skinning",
-			"Name": "1(蒙皮)"
+			"Name": "1 (Skinning)"
 		},
 		{
 			"Id": "Part173",
-			"Name": "1(旋转)"
+			"Name": "1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh62_Skinning",
-			"Name": "4(蒙皮)"
+			"Name": "4 (Skinning)"
 		},
 		{
 			"Id": "Part174",
-			"Name": "4(旋转)"
+			"Name": "4 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh68_Skinning",
-			"Name": "10(蒙皮)"
+			"Name": "10 (Skinning)"
 		},
 		{
 			"Id": "Part175",
-			"Name": "10(旋转)"
+			"Name": "10 (Rotation)"
 		},
 		{
 			"Id": "Part19",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part20",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "Part22",
-			"Name": "右手前"
+			"Name": "Right Hand Front"
 		},
 		{
 			"Id": "Part23",
-			"Name": "左手前"
+			"Name": "Left Hand Front"
 		},
 		{
 			"Id": "Part29",
-			"Name": "前指"
+			"Name": "Front Finger"
 		},
 		{
 			"Id": "Part30",
-			"Name": "前指阴影"
+			"Name": "Front Finger Shadow"
 		},
 		{
 			"Id": "Part31",
-			"Name": "麦克风"
+			"Name": "Microphone"
 		},
 		{
 			"Id": "Part36",
-			"Name": "前片"
+			"Name": "Front Piece"
 		},
 		{
 			"Id": "Part37",
-			"Name": "左手"
+			"Name": "Left Hand"
 		},
 		{
 			"Id": "Part39",
-			"Name": "前片"
+			"Name": "Front Piece"
 		},
 		{
 			"Id": "Part40",
-			"Name": "右手"
+			"Name": "Right Hand"
 		},
 		{
 			"Id": "Part44",
-			"Name": "蝴蝶结"
+			"Name": "Ribbon Bow"
 		},
 		{
 			"Id": "Part46",
-			"Name": "坠饰"
+			"Name": "Charm"
 		},
 		{
 			"Id": "ArtMesh201_Skinning",
-			"Name": "帽子2(蒙皮)"
+			"Name": "Hat 2 (Skinning)"
 		},
 		{
 			"Id": "Part71",
-			"Name": "帽子2(旋转)"
+			"Name": "Hat 2 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh202_Skinning",
-			"Name": "帽子3(蒙皮)"
+			"Name": "Hat 3 (Skinning)"
 		},
 		{
 			"Id": "Part72",
-			"Name": "帽子3(旋转)"
+			"Name": "Hat 3 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh203_Skinning",
-			"Name": "帽子4(蒙皮)"
+			"Name": "Hat 4 (Skinning)"
 		},
 		{
 			"Id": "Part73",
-			"Name": "帽子4(旋转)"
+			"Name": "Hat 4 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh224_Skinning",
-			"Name": "挂坠1(蒙皮)"
+			"Name": "Pendant 1 (Skinning)"
 		},
 		{
 			"Id": "Part69",
-			"Name": "挂坠1(旋转)"
+			"Name": "Pendant 1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh225_Skinning",
-			"Name": "挂坠2(蒙皮)"
+			"Name": "Pendant 2 (Skinning)"
 		},
 		{
 			"Id": "Part70",
-			"Name": "挂坠2(旋转)"
+			"Name": "Pendant 2 (Rotation)"
 		},
 		{
 			"Id": "Part55",
-			"Name": "刘海蝴蝶结"
+			"Name": "Bangs Bow"
 		},
 		{
 			"Id": "Part170",
@@ -2100,51 +2100,51 @@
 		},
 		{
 			"Id": "Part63",
-			"Name": "生气"
+			"Name": "Angry"
 		},
 		{
 			"Id": "Part64",
-			"Name": "泪眼"
+			"Name": "Teary Eyes"
 		},
 		{
 			"Id": "Part67",
-			"Name": "爱心眼"
+			"Name": "Heart Eyes"
 		},
 		{
 			"Id": "Part68",
-			"Name": "星星眼"
+			"Name": "Star Eyes"
 		},
 		{
 			"Id": "Part90",
-			"Name": "右眼"
+			"Name": "Right Eye"
 		},
 		{
 			"Id": "Part91",
-			"Name": "左眼"
+			"Name": "Left Eye"
 		},
 		{
 			"Id": "Part92",
-			"Name": "嘴巴"
+			"Name": "Mouth"
 		},
 		{
 			"Id": "Part150",
-			"Name": "部件150"
+			"Name": "Part 150"
 		},
 		{
 			"Id": "ArtMesh473_Skinning",
-			"Name": "耳环(蒙皮)"
+			"Name": "Earring (Skinning)"
 		},
 		{
 			"Id": "Part169",
-			"Name": "耳环(旋转)"
+			"Name": "Earring (Rotation)"
 		},
 		{
 			"Id": "ArtMesh211_Skinning",
-			"Name": "耳环(蒙皮)"
+			"Name": "Earring (Skinning)"
 		},
 		{
 			"Id": "Part168",
-			"Name": "耳环(旋转)"
+			"Name": "Earring (Rotation)"
 		},
 		{
 			"Id": "Part109",
@@ -2152,423 +2152,423 @@
 		},
 		{
 			"Id": "Part98",
-			"Name": "上衣"
+			"Name": "Top"
 		},
 		{
 			"Id": "Part100",
-			"Name": "袖子"
+			"Name": "Sleeve"
 		},
 		{
 			"Id": "Part103",
-			"Name": "胸口"
+			"Name": "Chest"
 		},
 		{
 			"Id": "Part105",
-			"Name": "动作大臂"
+			"Name": "Motion Upper Arm"
 		},
 		{
 			"Id": "Part112",
-			"Name": "胳膊"
+			"Name": "Arm"
 		},
 		{
 			"Id": "Part118",
-			"Name": "腰带绑带"
+			"Name": "Waist Straps"
 		},
 		{
 			"Id": "Part119",
-			"Name": "裙撑"
+			"Name": "Petticoat"
 		},
 		{
 			"Id": "Part124",
-			"Name": "短裙"
+			"Name": "Short Skirt"
 		},
 		{
 			"Id": "Part125",
-			"Name": "腿"
+			"Name": "Leg"
 		},
 		{
 			"Id": "Part141",
-			"Name": "中"
+			"Name": "Center"
 		},
 		{
 			"Id": "Part144",
-			"Name": "后"
+			"Name": "Back"
 		},
 		{
 			"Id": "Part146",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part147",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "Part148",
-			"Name": "后发"
+			"Name": "Back Hair"
 		},
 		{
 			"Id": "Part32",
-			"Name": "蝴蝶结"
+			"Name": "Ribbon Bow"
 		},
 		{
 			"Id": "ArtMesh193_Skinning",
-			"Name": "坠饰1(蒙皮)"
+			"Name": "Charm 1 (Skinning)"
 		},
 		{
 			"Id": "Part78",
-			"Name": "坠饰1(旋转)"
+			"Name": "Charm 1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh194_Skinning",
-			"Name": "坠饰2(蒙皮)"
+			"Name": "Charm 2 (Skinning)"
 		},
 		{
 			"Id": "Part77",
-			"Name": "坠饰2(旋转)"
+			"Name": "Charm 2 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh195_Skinning",
-			"Name": "坠饰3(蒙皮)"
+			"Name": "Charm 3 (Skinning)"
 		},
 		{
 			"Id": "Part76",
-			"Name": "坠饰3(旋转)"
+			"Name": "Charm 3 (Rotation)"
 		},
 		{
 			"Id": "Part56",
-			"Name": "阴影"
+			"Name": "Shadow"
 		},
 		{
 			"Id": "Part57",
-			"Name": "刘海"
+			"Name": "Bangs"
 		},
 		{
 			"Id": "Part61",
-			"Name": "阴影"
+			"Name": "Shadow"
 		},
 		{
 			"Id": "Part65",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part66",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "Part93",
-			"Name": "口腔"
+			"Name": "Mouth Interior"
 		},
 		{
 			"Id": "Part99",
-			"Name": "衣服"
+			"Name": "Outfit"
 		},
 		{
 			"Id": "Part101",
-			"Name": "右袖子"
+			"Name": "Right Sleeve"
 		},
 		{
 			"Id": "Part102",
-			"Name": "左袖子"
+			"Name": "Left Sleeve"
 		},
 		{
 			"Id": "Part104",
-			"Name": "蝴蝶结"
+			"Name": "Ribbon Bow"
 		},
 		{
 			"Id": "Part106",
-			"Name": "通用"
+			"Name": "General"
 		},
 		{
 			"Id": "Part113",
-			"Name": "右手"
+			"Name": "Right Hand"
 		},
 		{
 			"Id": "Part115",
-			"Name": "左手"
+			"Name": "Left Hand"
 		},
 		{
 			"Id": "Part120",
-			"Name": "右裙"
+			"Name": "Right Skirt"
 		},
 		{
 			"Id": "ArtMesh728_Skinning",
-			"Name": "1(蒙皮)"
+			"Name": "1 (Skinning)"
 		},
 		{
 			"Id": "Part153",
-			"Name": "1(旋转)"
+			"Name": "1 (Rotation)"
 		},
 		{
 			"Id": "Part122",
-			"Name": "左裙"
+			"Name": "Left Skirt"
 		},
 		{
 			"Id": "ArtMesh604_Skinning",
-			"Name": "4(蒙皮)"
+			"Name": "4 (Skinning)"
 		},
 		{
 			"Id": "Part151",
-			"Name": "4(旋转)"
+			"Name": "4 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh607_Skinning",
-			"Name": "7(蒙皮)"
+			"Name": "7 (Skinning)"
 		},
 		{
 			"Id": "Part111",
-			"Name": "7(旋转)"
+			"Name": "7 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh610_Skinning",
-			"Name": "10(蒙皮)"
+			"Name": "10 (Skinning)"
 		},
 		{
 			"Id": "Part110",
-			"Name": "10(旋转)"
+			"Name": "10 (Rotation)"
 		},
 		{
 			"Id": "Part126",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part132",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "Part142",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part143",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "Part154",
-			"Name": "长发"
+			"Name": "Long Hair"
 		},
 		{
 			"Id": "ArtMesh129_Skinning",
-			"Name": "3(蒙皮)"
+			"Name": "3 (Skinning)"
 		},
 		{
 			"Id": "Part80",
-			"Name": "3(旋转)"
+			"Name": "3 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh131_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part79",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "Part58",
-			"Name": "中"
+			"Name": "Center"
 		},
 		{
 			"Id": "Part59",
-			"Name": "右"
+			"Name": "Right"
 		},
 		{
 			"Id": "Part60",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "Part107",
-			"Name": "右大臂"
+			"Name": "Right Upper Arm"
 		},
 		{
 			"Id": "Part108",
-			"Name": "左大臂"
+			"Name": "Left Upper Arm"
 		},
 		{
 			"Id": "Part114",
-			"Name": "手"
+			"Name": "Hand"
 		},
 		{
 			"Id": "Part116",
-			"Name": "手"
+			"Name": "Hand"
 		},
 		{
 			"Id": "Part121",
-			"Name": "下摆"
+			"Name": "Hem"
 		},
 		{
 			"Id": "Part123",
-			"Name": "下摆"
+			"Name": "Hem"
 		},
 		{
 			"Id": "Part127",
-			"Name": "鞋子"
+			"Name": "Shoes"
 		},
 		{
 			"Id": "Part129",
-			"Name": "右袜子"
+			"Name": "Right Sock"
 		},
 		{
 			"Id": "Part131",
-			"Name": "右腿"
+			"Name": "Right Leg"
 		},
 		{
 			"Id": "Part133",
-			"Name": "鞋子"
+			"Name": "Shoes"
 		},
 		{
 			"Id": "Part135",
-			"Name": "右袜子"
+			"Name": "Right Sock"
 		},
 		{
 			"Id": "Part137",
-			"Name": "右腿"
+			"Name": "Right Leg"
 		},
 		{
 			"Id": "Part155",
-			"Name": "长发"
+			"Name": "Long Hair"
 		},
 		{
 			"Id": "ArtMesh729_Skinning",
-			"Name": "1(蒙皮)"
+			"Name": "1 (Skinning)"
 		},
 		{
 			"Id": "Part152",
-			"Name": "1(旋转)"
+			"Name": "1 (Rotation)"
 		},
 		{
 			"Id": "Part128",
-			"Name": "蝴蝶结"
+			"Name": "Ribbon Bow"
 		},
 		{
 			"Id": "Part130",
-			"Name": "蝴蝶结"
+			"Name": "Ribbon Bow"
 		},
 		{
 			"Id": "Part134",
-			"Name": "蝴蝶结"
+			"Name": "Ribbon Bow"
 		},
 		{
 			"Id": "Part136",
-			"Name": "蝴蝶结"
+			"Name": "Ribbon Bow"
 		},
 		{
 			"Id": "Part156",
-			"Name": "左"
+			"Name": "Left"
 		},
 		{
 			"Id": "Part157",
-			"Name": "后发"
+			"Name": "Back Hair"
 		},
 		{
 			"Id": "ArtMesh618_Skinning",
-			"Name": "4(蒙皮)"
+			"Name": "4 (Skinning)"
 		},
 		{
 			"Id": "Part83",
-			"Name": "4(旋转)"
+			"Name": "4 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh619_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part82",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh644_Skinning",
-			"Name": "4(蒙皮)"
+			"Name": "4 (Skinning)"
 		},
 		{
 			"Id": "Part15",
-			"Name": "4(旋转)"
+			"Name": "4 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh645_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part81",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh741_Skinning",
-			"Name": "1(蒙皮)"
+			"Name": "1 (Skinning)"
 		},
 		{
 			"Id": "Part164",
-			"Name": "1(旋转)"
+			"Name": "1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh742_Skinning",
-			"Name": "2(蒙皮)"
+			"Name": "2 (Skinning)"
 		},
 		{
 			"Id": "Part159",
-			"Name": "2(旋转)"
+			"Name": "2 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh743_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part165",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh30_Skinning",
-			"Name": "1(蒙皮)"
+			"Name": "1 (Skinning)"
 		},
 		{
 			"Id": "Part160",
-			"Name": "1(旋转)"
+			"Name": "1 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh31_Skinning",
-			"Name": "2(蒙皮)"
+			"Name": "2 (Skinning)"
 		},
 		{
 			"Id": "Part158",
-			"Name": "2(旋转)"
+			"Name": "2 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh32_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part161",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh744_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part166",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh745_Skinning",
-			"Name": "8(蒙皮)"
+			"Name": "8 (Skinning)"
 		},
 		{
 			"Id": "Part167",
-			"Name": "8(旋转)"
+			"Name": "8 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh34_Skinning",
-			"Name": "5(蒙皮)"
+			"Name": "5 (Skinning)"
 		},
 		{
 			"Id": "Part163",
-			"Name": "5(旋转)"
+			"Name": "5 (Rotation)"
 		},
 		{
 			"Id": "ArtMesh35_Skinning",
-			"Name": "8(蒙皮)"
+			"Name": "8 (Skinning)"
 		},
 		{
 			"Id": "Part162",
-			"Name": "8(旋转)"
+			"Name": "8 (Rotation)"
 		}
 	],
 	"CombinedParameters": [

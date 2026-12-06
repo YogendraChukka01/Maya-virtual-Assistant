@@ -1,10 +1,10 @@
 {
     "Version": 1,
-    "Name": "魔女",
+    "Name": "Maya",
     "ModelID": "ccdfa1f8067a4a0c989b65592cc0f16f",
     "FileReferences": {
         "Icon": "",
-        "Model": "魔女.model3.json",
+        "Model": "maya.model3.json",
         "IdleAnimation": "Scene1.motion3.json",
         "IdleAnimationWhenTrackingLost": "Scene1.motion3.json"
     },
@@ -488,7 +488,7 @@
     "Hotkeys": [
         {
             "HotkeyID": "fd37330e5b2b49b59193643dfac813d2",
-            "Name": "小幽灵切换",
+            "Name": "Little Ghost Toggle",
             "Action": "ToggleExpression",
             "File": "cw.exp3.json",
             "Folder": "",
@@ -597,7 +597,7 @@
         },
         {
             "HotkeyID": "4c7bcc94fd854c31acb8498f6ec2c658",
-            "Name": "黑脸",
+            "Name": "Dark Face",
             "Action": "ToggleExpression",
             "File": "h.exp3.json",
             "Folder": "",
@@ -706,7 +706,7 @@
         },
         {
             "HotkeyID": "b1c9de3ecd8344348962a65d486af966",
-            "Name": "蝴蝶结切换",
+            "Name": "Ribbon Bow Toggle",
             "Action": "ToggleExpression",
             "File": "hdj.exp3.json",
             "Folder": "",
@@ -815,7 +815,7 @@
         },
         {
             "HotkeyID": "3a1986ed9d604a2c960e6cb8e47053ed",
-            "Name": "哭哭",
+            "Name": "Crying",
             "Action": "ToggleExpression",
             "File": "ku.exp3.json",
             "Folder": "",
@@ -924,7 +924,7 @@
         },
         {
             "HotkeyID": "aa0ab746fc194fee92538f8cc1b64033",
-            "Name": "生气",
+            "Name": "Angry",
             "Action": "ToggleExpression",
             "File": "sq.exp3.json",
             "Folder": "",
@@ -1033,7 +1033,7 @@
         },
         {
             "HotkeyID": "82d2c7ae61664b3d87f2ec0f22fc2b8d",
-            "Name": "爱心眼",
+            "Name": "Heart Eyes",
             "Action": "ToggleExpression",
             "File": "x.exp3.json",
             "Folder": "",
@@ -1142,7 +1142,7 @@
         },
         {
             "HotkeyID": "c270e0e526eb499f9b628623bfccf5a5",
-            "Name": "星星眼",
+            "Name": "Star Eyes",
             "Action": "ToggleExpression",
             "File": "xx.exp3.json",
             "Folder": "",
@@ -1251,7 +1251,7 @@
         },
         {
             "HotkeyID": "7c77c012417f4a2fa0bb8742ccaf5c66",
-            "Name": "眼镜切换",
+            "Name": "Glasses Toggle",
             "Action": "ToggleExpression",
             "File": "yj.exp3.json",
             "Folder": "",
@@ -1360,7 +1360,7 @@
         },
         {
             "HotkeyID": "efffb2918c1440f48fa906b9c4c50f4f",
-            "Name": "打游戏手势",
+            "Name": "Gaming Pose",
             "Action": "ToggleExpression",
             "File": "zs1.exp3.json",
             "Folder": "",
@@ -1469,7 +1469,7 @@
         },
         {
             "HotkeyID": "f414496f84e74e888f9329fe4f56cd7a",
-            "Name": "话筒手势",
+            "Name": "Microphone Pose",
             "Action": "ToggleExpression",
             "File": "zs2.exp3.json",
             "Folder": "",
@@ -1578,7 +1578,7 @@
         },
         {
             "HotkeyID": "9dc6f95864a7477e9375a423517aa919",
-            "Name": "法杖召唤",
+            "Name": "Magic Wand",
             "Action": "ToggleExpression",
             "File": "fz.exp3.json",
             "Folder": "",
@@ -1687,7 +1687,7 @@
         },
         {
             "HotkeyID": "b9cf4e5c313646e5a848be016e9cd5cb",
-            "Name": "帽子切换",
+            "Name": "Witch Hat Toggle",
             "Action": "ToggleExpression",
             "File": "mz.exp3.json",
             "Folder": "",
@@ -1796,7 +1796,7 @@
         },
         {
             "HotkeyID": "f33f52ac80fd4d85970a18059913fd3a",
-            "Name": "归零",
+            "Name": "Reset Expressions",
             "Action": "RemoveAllExpressions",
             "File": "",
             "Folder": "",

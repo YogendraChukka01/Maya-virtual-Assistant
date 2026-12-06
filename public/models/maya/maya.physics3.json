@@ -95,23 +95,23 @@
 			},
 			{
 				"Id": "PhysicsSetting20",
-				"Name": "胸x"
+				"Name": "ChestX"
 			},
 			{
 				"Id": "PhysicsSetting21",
-				"Name": "胸y"
+				"Name": "ChestY"
 			},
 			{
 				"Id": "PhysicsSetting22",
-				"Name": "惯性x"
+				"Name": "InertiaX"
 			},
 			{
 				"Id": "PhysicsSetting23",
-				"Name": "惯性y"
+				"Name": "InertiaY"
 			},
 			{
 				"Id": "PhysicsSetting24",
-				"Name": "头惯性"
+				"Name": "HeadInertia"
 			},
 			{
 				"Id": "PhysicsSetting25",
@@ -119,11 +119,11 @@
 			},
 			{
 				"Id": "PhysicsSetting26",
-				"Name": "头身Z"
+				"Name": "HeadBodyZ"
 			},
 			{
 				"Id": "PhysicsSetting27",
-				"Name": "zz嘴巴物理"
+				"Name": "MouthPhysics"
 			},
 			{
 				"Id": "PhysicsSetting28",
@@ -139,7 +139,7 @@
 			},
 			{
 				"Id": "PhysicsSetting31",
-				"Name": "歪嘴物理"
+				"Name": "MouthTiltPhysics"
 			},
 			{
 				"Id": "PhysicsSetting32",

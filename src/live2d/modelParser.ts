@@ -6,9 +6,9 @@ import type {
   ParsedModelManifest,
 } from '../types/vtuber';
 
-export const MODEL_URL = '/models/魔女/魔女.model3.json';
-export const MODEL_BASE_PATH = '/models/魔女/';
-const CUSTOM_LABELS_STORAGE_KEY = 'majo_custom_expression_labels_v1';
+export const MODEL_URL = '/models/maya/maya.model3.json';
+export const MODEL_BASE_PATH = '/models/maya/';
+const CUSTOM_LABELS_STORAGE_KEY = 'maya_custom_expression_labels_v1';
 
 interface DefaultExpressionMeta {
   defaultLabel: string;
@@ -17,7 +17,7 @@ interface DefaultExpressionMeta {
 }
 
 /**
- * Default human-readable labels derived from 魔女.vtube.json and .exp3.json definitions.
+ * Default human-readable labels derived from maya.vtube.json and .exp3.json definitions.
  */
 export const DEFAULT_EXPRESSION_META: Record<string, DefaultExpressionMeta> = {
   x: { defaultLabel: 'Heart Eyes (Love / Affection)', category: 'emotion', hotkey: 'S' },
@@ -139,7 +139,7 @@ export async function parseLive2DModelManifest(
   // Parse optional VTube Studio config (.vtube.json) for native expression names/hotkeys
   const vtubeHotkeyMap = new Map<string, { nativeName: string; hotkey?: string }>();
   try {
-    const vtubeRes = await fetch(`${basePath}魔女.vtube.json`);
+    const vtubeRes = await fetch(`${basePath}maya.vtube.json`);
     if (vtubeRes.ok) {
       const vtubeJson = (await vtubeRes.json()) as RawVtubeJson;
       for (const hk of vtubeJson.Hotkeys ?? []) {

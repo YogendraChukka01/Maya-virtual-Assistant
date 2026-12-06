@@ -27,7 +27,7 @@ import type {
 } from './types/vtuber';
 import { VoicePipeline } from './voice/VoicePipeline';
 
-const SETTINGS_STORAGE_KEY = 'majo_vtuber_settings_v1';
+const SETTINGS_STORAGE_KEY = 'maya_vtuber_settings_v1';
 
 const DEFAULT_SETTINGS: AppSettings = {
   aiProvider: 'demo',
@@ -163,7 +163,7 @@ export function App() {
     []
   );
 
-  // Parse 魔女.model3.json & 魔女.cdi3.json at startup
+  // Parse maya.model3.json & maya.cdi3.json at startup
   useEffect(() => {
     let active = true;
     parseLive2DModelManifest()
